@@ -269,7 +269,7 @@ const Portfolio = () => {
             <motion.a
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
-              href="https://wa.me/+919336299912"
+              href="https://wa.me/919336299912"
               target="_blank"
               className={`px-8 py-4 ${darkMode ? 'bg-gray-800' : 'bg-white'} rounded-full font-semibold border-2 border-purple-500 flex items-center gap-2`}
             >
@@ -844,7 +844,7 @@ const Portfolio = () => {
             <motion.a
               whileHover={{ scale: 1.1, y: -5 }}
               whileTap={{ scale: 0.95 }}
-              href="https://wa.me/+919336299912"
+              href="https://wa.me/919336299912"
               target="_blank"
               className="px-10 py-5 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full font-semibold text-white shadow-lg shadow-green-500/50 flex items-center gap-3 text-lg"
             >
@@ -976,7 +976,7 @@ const Portfolio = () => {
                 <motion.a
                   whileHover={{ scale: 1.2, rotate: 5 }}
                   whileTap={{ scale: 0.9 }}
-                  href="https://wa.me/+919336299912"
+                  href="https://wa.me/919336299912"
                   target="_blank"
                   className="w-12 h-12 rounded-full bg-gradient-to-r from-green-500 to-emerald-500 flex items-center justify-center text-white"
                 >
